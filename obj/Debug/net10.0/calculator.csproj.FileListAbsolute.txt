@@ -1,0 +1,14 @@
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/bin/Debug/net10.0/calculator
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/bin/Debug/net10.0/calculator.deps.json
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/bin/Debug/net10.0/calculator.runtimeconfig.json
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/bin/Debug/net10.0/calculator.dll
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/bin/Debug/net10.0/calculator.pdb
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/obj/Debug/net10.0/calculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/obj/Debug/net10.0/calculator.AssemblyInfoInputs.cache
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/obj/Debug/net10.0/calculator.AssemblyInfo.cs
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/obj/Debug/net10.0/calculator.csproj.CoreCompileInputs.cache
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/obj/Debug/net10.0/calculator.dll
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/obj/Debug/net10.0/refint/calculator.dll
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/obj/Debug/net10.0/calculator.pdb
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/obj/Debug/net10.0/calculator.genruntimeconfig.cache
+/Users/igor/Desktop/Programming/c_sharp_tasks/calculator/obj/Debug/net10.0/ref/calculator.dll
